@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basiima Cornelious — Product Designer &amp; Web Developer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23254EDA'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial, sans-serif' font-weight='800' font-size='38'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="asterisk asterisk-blue" aria-hidden="true">✳</span>
+        <span class="brand-text">Basiima</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#community" class="nav-link">Community</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="icon-btn" aria-label="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-dark btn-sm">Let's talk ↗</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="status-badge">
+              <span class="dot-green"></span>
+              Open to opportunities
+            </span>
+            <span class="location-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#254EDA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Kampala, Uganda
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Basiima<br />
+            <span class="hero-title-accent">Cornelious<span class="blue-dot">.</span></span>
+          </h1>
+          <svg class="hero-underline" viewBox="0 0 280 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 10.5C68 3.5 182 2.5 277 9.5" stroke="#254EDA" stroke-width="4" stroke-linecap="round" />
+          </svg>
+
+          <p class="hero-subtitle">
+            <strong>Product Designer (UI/UX) &amp; Web Developer | WordPress &amp; Growth-Focused Web Builder</strong><br />
+            I design intuitive digital products, build fast, responsive websites with modern frontend tools and WordPress, and optimize them to attract and convert users.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#work" class="btn btn-primary">View my work ↓</a>
+            <a href="Basiima_Cornelious_CV.pdf" download="Basiima_Cornelious_CV.pdf" class="btn btn-outline">Download CV ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit-wrapper">
+            <!-- Profile portrait -->
+            <div class="portrait-card">
+              <img src="profile.jpg" alt="Basiima Cornelious" class="portrait-img" />
+            </div>
+
+            <span class="floating-pill pill-blue">WordPress Developer</span>
+            <span class="floating-pill pill-purple">Digital Marketer</span>
+            <span class="floating-pill pill-coral">AI Builder</span>
+            <span class="floating-pill pill-teal">UI/UX Designer</span>
+            <span class="floating-pill pill-pink">Web Developer</span>
+            <span class="floating-pill pill-indigo">Building Digital Experiences</span>
+            <span class="sparkle sparkle-1">✦</span>
+            <span class="sparkle sparkle-2">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section section-white" id="work">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="asterisk asterisk-blue" aria-hidden="true">✳</span>
+            Selected work
+          </h2>
+          <a href="#work" class="section-link">View all work ↗</a>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-thumb work-thumb-photo">
+              <img src="sacco-manager.png" alt="SACCO Manager application screenshot" class="work-thumb-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>Web Application</span>
+                <span>2026</span>
+              </div>
+              <h3>SACCO Manager</h3>
+              <p>A secure cooperative workspace for managing SACCO member records, savings, loans, and financial tools.</p>
+              <div class="tag-row">
+                <span class="tag">Web App</span>
+                <span class="tag">FinTech</span>
+                <span class="tag">System Design</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb work-thumb-photo">
+              <img src="udc-website.jpg" alt="Uganda Development Corporation website screenshot" class="work-thumb-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>Website Development</span>
+                <span>2025</span>
+              </div>
+              <h3>UDC Website</h3>
+              <p>Corporate website for Uganda Development Corporation highlighting industrial growth, investments, and priority sectors.</p>
+              <div class="tag-row">
+                <span class="tag">WordPress</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Responsive</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb work-thumb-photo">
+              <img src="abmak-design.png" alt="ABMAK Associates UI/UX design screenshot" class="work-thumb-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>UI/UX Design</span>
+                <span>2025</span>
+              </div>
+              <h3>ABMAK Associates</h3>
+              <p>Modern editorial UI/UX design for a leading Ugandan business law firm, focused on clarity, trust, and results.</p>
+              <div class="tag-row">
+                <span class="tag">UI/UX Design</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Branding</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb work-thumb-photo">
+              <img src="attendance-system.png" alt="Attendance System dashboard screenshot" class="work-thumb-img" />
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <span>Web Application</span>
+                <span>2026</span>
+              </div>
+              <h3>Attendance System</h3>
+              <p>Staff attendance tracking, leave management, and real-time reporting dashboard for teams and organizations.</p>
+              <div class="tag-row">
+                <span class="tag">Dashboard</span>
+                <span class="tag">UI/UX</span>
+                <span class="tag">Automation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta-center">
+          <a href="#contact" class="btn btn-outline">Explore all projects ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Community Section -->
+    <section class="section section-dark" id="community">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title text-white">
+            <span class="asterisk asterisk-yellow" aria-hidden="true">✳</span>
+            Leadership &amp; community
+          </h2>
+        </div>
+
+        <div class="community-spotlight">
+          <div class="community-image" id="communityImage" style="background-image: linear-gradient(to top, rgba(18, 18, 20, 0.75), rgba(18, 18, 20, 0.15)), url('community-design-code.jpg'); background-size: cover; background-position: center;">
+            <div class="community-visual-badge" id="communityBadge">Keynote &amp; Mentorship</div>
+          </div>
+          <div class="community-details">
+            <h3 id="communityTitle">Design &amp; Code Kampala</h3>
+            <p class="community-role" id="communityRole">Founder &amp; Lead Organizer</p>
+            <p class="community-desc" id="communityDesc">
+              Leading monthly hands-on workshops and design critiques for aspiring product designers
+              and frontend developers, helping over 300+ students ship their first portfolio projects.
+            </p>
+            <div class="carousel-controls">
+              <button class="circle-btn" id="prevCommunity" aria-label="Previous story">←</button>
+              <button class="circle-btn" id="nextCommunity" aria-label="Next story">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-thumbs" id="communityThumbs">
+          <button class="thumb-item active" data-index="0">Design &amp; Code</button>
+          <button class="thumb-item" data-index="1">UX Hackathon</button>
+          <button class="thumb-item" data-index="2">Open Source</button>
+          <button class="thumb-item" data-index="3">Campus Talks</button>
+          <button class="thumb-item" data-index="4">Mentor Circle</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section section-muted" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="asterisk asterisk-blue" aria-hidden="true">✳</span>
+            About me
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-label">Get to know me</div>
+          <div class="about-body">
+            <p>
+              I'm <strong>Basiima Cornelious</strong>, a multidisciplinary WordPress Developer, Digital Marketer,
+              UI/UX Designer, Web Developer, and AI Builder passionate about creating innovative digital experiences
+              that transform complex problems into clean, intuitive, accessible, and user-friendly solutions. I
+              specialize in bridging the gap between creative visual design, technology, and practical implementation,
+              turning ideas into functional digital products that deliver real value.
+            </p>
+            <p>
+              Over the past few years, I've collaborated with startups, agencies, businesses, and community initiatives
+              to design scalable interfaces, develop responsive websites and web applications, build custom digital
+              systems, implement AI-powered solutions and automation, and mentor emerging talent in technology.
+            </p>
+            <p>
+              My expertise spans website design and development, software development, UI/UX design, search engine
+              optimization (SEO), digital marketing, branding, graphic design, cybersecurity, IT consultancy, and
+              business process automation. I enjoy exploring emerging technologies and leveraging AI tools to
+              streamline workflows, improve productivity, and create smarter digital solutions.
+            </p>
+            <p>
+              I believe great technology should not only look good but also solve real-world problems, simplify
+              processes, and create meaningful experiences. My goal is to help individuals, businesses, and
+              organizations embrace digital transformation through innovative, reliable, and scalable technology
+              solutions.
+            </p>
+            <div class="skills-wrap">
+              <span class="skill-pill">Figma</span>
+              <span class="skill-pill">HTML5 &amp; CSS3</span>
+              <span class="skill-pill">Wordpress Development</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">UI/UX Design</span>
+              <span class="skill-pill">Design Systems</span>
+              <span class="skill-pill">Digital Systems</span>
+              <span class="skill-pill">Accessibility</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Let's Talk / Footer Section -->
+  <footer class="footer-section" id="contact">
+    <div class="container">
+      <div class="footer-heading-row">
+        <h2 class="footer-title">
+          Let's talk <span class="asterisk asterisk-yellow" aria-hidden="true">✳</span>
+        </h2>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-info">
+          <p class="footer-lead">
+            Have a project in mind or want to collaborate? Let's build something great together.
+          </p>
+          <a href="tel:+256705821587" class="footer-contact-link">📞 +256 705 821 587</a>
+          <a href="https://wa.me/256705821587" target="_blank" rel="noreferrer" class="footer-contact-link">💬 Chat on WhatsApp ↗</a>
+          <a href="mailto:corneliousact@gmail.com" class="footer-contact-email">corneliousact@gmail.com</a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-yellow">Send message →</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2027 Basiima Cornelious</span>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/bestwebdigitalconstultant/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://x.com" target="_blank" rel="noreferrer">X ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
